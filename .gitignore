@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local signatures/data artifacts (optional; remove if you want to version these)
+# signatures/*.json
